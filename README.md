@@ -1,10 +1,13 @@
-# HR-Analytics-Dashboard-Unlocking-Workforce-Insights
+# Workforce analytics · Employee attrition
+
+The dashboard preview lets readers compare workforce composition and exits. Use the same population and time window for each comparison and include group sizes alongside percentages.
+
+[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
 
 ![HR analytics dashboard](https://github.com/user-attachments/assets/14861ebd-6d7d-496c-a4d6-1d4b2f1869e1)
   
 ---
 
-#  HR Analytics Dashboard – Unlocking Workforce Insights
 
 > **Role:** Data Analyst | **Tools:** Power BI · DAX · SQL · Excel | **Domain:** Human Resources · People Analytics
 
